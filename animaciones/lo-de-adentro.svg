@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220" width="480" height="220" role="img" aria-label="Un mensaje para cambiar la batería rebota en el candado de Bip; el mensaje cargar entra">
+  <title>Un mensaje para cambiar la batería rebota en el candado de Bip; el mensaje cargar entra</title>
+  <style>
+
+    .mal { animation: mal 8s ease-in-out forwards; opacity: 0; }
+    .cruz { animation: cruz 8s ease-in-out forwards; opacity: 0; }
+    .bien { animation: bien 8s ease-in-out forwards; opacity: 0; }
+    .carga { animation: carga 8s ease-in-out forwards; transform-box: fill-box; transform-origin: 0% 50%; transform: scaleX(0.4); }
+    .ok { animation: ok 8s ease-in-out forwards; opacity: 0; }
+    @keyframes mal { 0% { transform: translateX(0); opacity: 0; } 4% { opacity: 1; } 20% { transform: translateX(170px); opacity: 1; } 32% { transform: translateX(80px); opacity: 1; } 38%, 100% { transform: translateX(60px); opacity: 0; } }
+    @keyframes cruz { 0%, 20% { opacity: 0; } 23%, 40% { opacity: 1; } 44%, 100% { opacity: 0; } }
+    @keyframes bien { 0%, 46% { transform: translateX(0); opacity: 0; } 50% { opacity: 1; } 66% { transform: translateX(180px); opacity: 1; } 70%, 100% { transform: translateX(190px); opacity: 0; } }
+    @keyframes carga { 0%, 68% { transform: scaleX(0.4); } 80%, 100% { transform: scaleX(0.9); } }
+    @keyframes ok { 0%, 78% { opacity: 0; } 82%, 100% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { * { animation-duration: 0.01s !important; animation-delay: 0s !important; } }
+  </style>
+  <rect x="1" y="1" width="478" height="218" rx="18" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="2"/>
+  <line x1="24" y1="196" x2="456" y2="196" stroke="#ddd6fe" stroke-width="3" stroke-linecap="round"/>
+  <text x="30" y="40" text-anchor="start" font-family="system-ui, sans-serif" font-size="15" font-weight="900" fill="#0f766e">Lo de adentro de Bip se pide, no se toca</text>
+  <g class="mal">
+    <rect x="30" y="80" width="136" height="30" rx="15" fill="#dc2626"/>
+    <text x="98" y="100" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#ffffff">bateria(999)</text>
+  </g>
+  <g class="bien">
+    <rect x="30" y="80" width="118" height="30" rx="15" fill="#0d9488"/>
+    <text x="89" y="100" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#ffffff">cargar(50)</text>
+  </g>
+  <g class="cruz"><circle cx="300" cy="95" r="16" fill="#fee2e2" stroke="#dc2626" stroke-width="3"/><path d="M 292 87 L 308 103 M 308 87 L 292 103" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/></g>
+  <g transform="translate(390 196)"><g transform="scale(1.0)">
+      <line x1="0" y1="-70" x2="0" y2="-84" stroke="#1e293b" stroke-width="3"/>
+      <circle cx="0" cy="-87" r="5" fill="#f59e0b"/>
+      <rect x="-32" y="-72" width="64" height="50" rx="12" fill="#3b82f6"/>
+      <rect x="-23" y="-65" width="46" height="26" rx="7" fill="#0f172a"/>
+      <circle cx="-10" cy="-52" r="4.5" fill="#67e8f9"/>
+      <circle cx="10" cy="-52" r="4.5" fill="#67e8f9"/>
+      <g fill="#1e293b"><circle cx="-21" cy="-14" r="9"/><circle cx="0" cy="-14" r="9"/><circle cx="21" cy="-14" r="9"/></g>
+      <g fill="#94a3b8"><circle cx="-21" cy="-14" r="3"/><circle cx="0" cy="-14" r="3"/><circle cx="21" cy="-14" r="3"/></g>
+    </g></g>
+  <rect x="340" y="56" width="100" height="18" rx="5" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+  <rect class="carga" x="342" y="58" width="96" height="14" rx="4" fill="#10b981"/>
+  <g transform="translate(445 48)"><rect x="-10" y="0" width="20" height="16" rx="3" fill="#f59e0b"/><path d="M -6 0 V -6 A 6 6 0 0 1 6 -6 V 0" fill="none" stroke="#b45309" stroke-width="3"/></g>
+  <text class="ok" x="458" y="214" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#0f766e">cargó 50: la regla la cuida Bip</text>
+</svg>

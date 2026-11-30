@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220" width="480" height="220" role="img" aria-label="Bip intenta avanzar sin batería y salta un cartel de error">
+  <title>Bip intenta avanzar sin batería y salta un cartel de error</title>
+  <style>
+
+    .men { animation: men 6s ease-in-out forwards; opacity: 0; }
+    .alerta { animation: alerta 6s ease-in-out forwards; opacity: 0; transform-box: fill-box; transform-origin: 50% 50%; }
+    .bip { animation: temblar 6s ease-in-out forwards; }
+    @keyframes men { 0% { transform: translateX(0); opacity: 0; } 5% { opacity: 1; } 35% { transform: translateX(200px); opacity: 1; } 40%, 100% { transform: translateX(210px); opacity: 0; } }
+    @keyframes alerta { 0%, 40% { opacity: 0; transform: scale(0.4); } 50% { opacity: 1; transform: scale(1.15); } 56%, 100% { opacity: 1; transform: scale(1); } }
+    @keyframes temblar { 0%, 40% { transform: translateX(0); } 44% { transform: translateX(-5px); } 48% { transform: translateX(5px); } 52% { transform: translateX(-3px); } 56%, 100% { transform: translateX(0); } }
+
+    @media (prefers-reduced-motion: reduce) { * { animation-duration: 0.01s !important; animation-delay: 0s !important; } }
+  </style>
+  <rect x="1" y="1" width="478" height="218" rx="18" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="2"/>
+  <line x1="24" y1="196" x2="456" y2="196" stroke="#ddd6fe" stroke-width="3" stroke-linecap="round"/>
+  <g class="men">
+    <rect x="30" y="110" width="109" height="30" rx="15" fill="#7c3aed"/>
+    <text x="84" y="130" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#ffffff">avanzar()</text>
+  </g>
+  <rect x="300" y="40" width="96" height="18" rx="5" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+  <text x="348" y="54" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="900" fill="#b91c1c">0</text>
+  <g transform="translate(348 196)"><g class="bip"><g transform="scale(1.0)">
+      <line x1="0" y1="-70" x2="0" y2="-84" stroke="#1e293b" stroke-width="3"/>
+      <circle cx="0" cy="-87" r="5" fill="#f59e0b"/>
+      <rect x="-32" y="-72" width="64" height="50" rx="12" fill="#3b82f6"/>
+      <rect x="-23" y="-65" width="46" height="26" rx="7" fill="#0f172a"/>
+      <circle cx="-10" cy="-52" r="4.5" fill="#67e8f9"/>
+      <circle cx="10" cy="-52" r="4.5" fill="#67e8f9"/>
+      <g fill="#1e293b"><circle cx="-21" cy="-14" r="9"/><circle cx="0" cy="-14" r="9"/><circle cx="21" cy="-14" r="9"/></g>
+      <g fill="#94a3b8"><circle cx="-21" cy="-14" r="3"/><circle cx="0" cy="-14" r="3"/><circle cx="21" cy="-14" r="3"/></g>
+    </g></g></g>
+  <g class="alerta">
+    <path d="M 150 26 L 196 104 L 104 104 Z" fill="#fde047" stroke="#ca8a04" stroke-width="4" stroke-linejoin="round"/>
+    <text x="150" y="92" text-anchor="middle" font-family="system-ui, sans-serif" font-size="40" font-weight="900" fill="#713f12">!</text>
+    <rect x="70" y="112" width="160" height="32" rx="10" fill="#dc2626"/>
+    <text x="150" y="133" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="900" fill="#ffffff">Sin batería</text>
+  </g>
+</svg>

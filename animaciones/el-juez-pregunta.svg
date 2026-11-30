@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220" width="480" height="220" role="img" aria-label="El juez le pregunta la velocidad a tres personajes, y cada uno responde algo distinto">
+  <title>El juez le pregunta la velocidad a tres personajes, y cada uno responde algo distinto</title>
+  <style>
+
+    .p1 { animation: p1 8s ease-in-out forwards; opacity: 0; } .p2 { animation: p2 8s ease-in-out forwards; opacity: 0; } .p3 { animation: p3 8s ease-in-out forwards; opacity: 0; }
+    .r1 { animation: r1 8s ease-in-out forwards; opacity: 0; } .r2 { animation: r2 8s ease-in-out forwards; opacity: 0; } .r3 { animation: r3 8s ease-in-out forwards; opacity: 0; }
+    @keyframes p1 { 0% { transform: translateX(0); opacity: 0; } 3% { opacity: 1; } 15% { transform: translateX(80px); opacity: 1; } 18%, 100% { transform: translateX(85px); opacity: 0; } }
+    @keyframes p2 { 0%, 24% { transform: translateX(0); opacity: 0; } 27% { opacity: 1; } 39% { transform: translateX(185px); opacity: 1; } 42%, 100% { transform: translateX(190px); opacity: 0; } }
+    @keyframes p3 { 0%, 48% { transform: translateX(0); opacity: 0; } 51% { opacity: 1; } 63% { transform: translateX(270px); opacity: 1; } 66%, 100% { transform: translateX(275px); opacity: 0; } }
+    @keyframes r1 { 0%, 17% { opacity: 0; } 21%, 100% { opacity: 1; } }@keyframes r2 { 0%, 41% { opacity: 0; } 45%, 100% { opacity: 1; } }@keyframes r3 { 0%, 65% { opacity: 0; } 69%, 100% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { * { animation-duration: 0.01s !important; animation-delay: 0s !important; } }
+  </style>
+  <rect x="1" y="1" width="478" height="218" rx="18" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="2"/>
+  <line x1="24" y1="196" x2="456" y2="196" stroke="#ddd6fe" stroke-width="3" stroke-linecap="round"/>
+  <g>
+    <rect x="30" y="96" width="70" height="90" rx="14" fill="#fde68a" stroke="#b45309" stroke-width="3"/>
+    <circle cx="65" cy="80" r="20" fill="#fcd34d" stroke="#b45309" stroke-width="3"/>
+    <circle cx="58" cy="78" r="3" fill="#78350f"/><circle cx="72" cy="78" r="3" fill="#78350f"/>
+    <line x1="100" y1="110" x2="118" y2="70" stroke="#78350f" stroke-width="3"/>
+    <rect x="118" y="58" width="22" height="16" fill="#0f172a"/><rect x="118" y="58" width="11" height="8" fill="#ffffff"/><rect x="129" y="66" width="11" height="8" fill="#ffffff"/>
+    <text x="65" y="150" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="900" fill="#78350f">JUEZ</text>
+  </g>
+  <g class="p1">
+    <rect x="110" y="22" width="127" height="30" rx="15" fill="#ea580c"/>
+    <text x="174" y="42" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#ffffff">velocidad()</text>
+  </g>
+  <g class="p2">
+    <rect x="110" y="22" width="127" height="30" rx="15" fill="#ea580c"/>
+    <text x="174" y="42" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#ffffff">velocidad()</text>
+  </g>
+  <g class="p3">
+    <rect x="110" y="22" width="127" height="30" rx="15" fill="#ea580c"/>
+    <text x="174" y="42" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#ffffff">velocidad()</text>
+  </g>
+  <g transform="translate(220 196)"><g transform="scale(1.0)">
+      <line x1="0" y1="-70" x2="0" y2="-84" stroke="#1e293b" stroke-width="3"/>
+      <circle cx="0" cy="-87" r="5" fill="#f59e0b"/>
+      <rect x="-32" y="-72" width="64" height="50" rx="12" fill="#3b82f6"/>
+      <rect x="-23" y="-65" width="46" height="26" rx="7" fill="#0f172a"/>
+      <circle cx="-10" cy="-52" r="4.5" fill="#67e8f9"/>
+      <circle cx="10" cy="-52" r="4.5" fill="#67e8f9"/>
+      <g fill="#1e293b"><circle cx="-21" cy="-14" r="9"/><circle cx="0" cy="-14" r="9"/><circle cx="21" cy="-14" r="9"/></g>
+      <g fill="#94a3b8"><circle cx="-21" cy="-14" r="3"/><circle cx="0" cy="-14" r="3"/><circle cx="21" cy="-14" r="3"/></g>
+    </g></g>
+  <g transform="translate(325 196)"><g>
+      <path d="M -8 -58 L -40 -88 L -30 -52 Z" fill="#86efac" stroke="#15803d" stroke-width="2"/>
+      <ellipse cx="0" cy="-34" rx="30" ry="22" fill="#22c55e"/>
+      <path d="M 26 -38 Q 52 -40 48 -12" fill="none" stroke="#22c55e" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="-26" cy="-58" r="15" fill="#22c55e"/>
+      <circle cx="-31" cy="-61" r="3.5" fill="#0f172a"/>
+      <rect x="-16" y="-14" width="9" height="14" rx="3" fill="#15803d"/>
+      <rect x="8" y="-14" width="9" height="14" rx="3" fill="#15803d"/>
+    </g></g>
+  <g transform="translate(415 196)"><g transform="scale(0.8)">
+      <line x1="0" y1="-70" x2="0" y2="-84" stroke="#1e293b" stroke-width="3"/>
+      <circle cx="0" cy="-87" r="5" fill="#f59e0b"/>
+      <rect x="-32" y="-72" width="64" height="50" rx="12" fill="#94a3b8"/>
+      <rect x="-23" y="-65" width="46" height="26" rx="7" fill="#0f172a"/>
+      <circle cx="-10" cy="-52" r="4.5" fill="#67e8f9"/>
+      <circle cx="10" cy="-52" r="4.5" fill="#67e8f9"/>
+      <g fill="#1e293b"><circle cx="-21" cy="-14" r="9"/><circle cx="0" cy="-14" r="9"/><circle cx="21" cy="-14" r="9"/></g>
+      <g fill="#94a3b8"><circle cx="-21" cy="-14" r="3"/><circle cx="0" cy="-14" r="3"/><circle cx="21" cy="-14" r="3"/></g>
+    </g></g>
+  <g class="r1">
+    <rect x="190.0" y="66" width="60" height="30" rx="10" fill="#ffffff" stroke="#c4b5fd" stroke-width="2"/>
+    <text x="220" y="87" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="900" fill="#1e1b4b">25</text>
+  </g>
+  <g class="r2">
+    <rect x="285.0" y="66" width="60" height="30" rx="10" fill="#ffffff" stroke="#c4b5fd" stroke-width="2"/>
+    <text x="315" y="87" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="900" fill="#1e1b4b">30</text>
+  </g>
+  <g class="r3">
+    <rect x="393.0" y="88" width="44" height="30" rx="10" fill="#ffffff" stroke="#c4b5fd" stroke-width="2"/>
+    <text x="415" y="109" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="900" fill="#1e1b4b">5</text>
+  </g>
+</svg>
