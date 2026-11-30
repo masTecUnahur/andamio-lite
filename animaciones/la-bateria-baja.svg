@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220" width="480" height="220" role="img" aria-label="Bip avanza y su batería baja de a 10">
+  <title>Bip avanza y su batería baja de a 10</title>
+  <style>
+
+    .bip { animation: avanzar 8s ease-in-out forwards; }
+    .carga { animation: gastar 8s ease-in-out forwards; transform-box: fill-box; transform-origin: 0% 50%; }
+    .n0 { animation: n0 8s ease-in-out forwards; } .n1 { animation: n1 8s ease-in-out forwards; opacity: 0; } .n2 { animation: n2 8s ease-in-out forwards; opacity: 0; }
+    .orden { animation: orden 8s ease-in-out forwards; opacity: 0; }
+    @keyframes avanzar { 0%, 15% { transform: translate(110px, 186px); } 30%, 50% { transform: translate(210px, 186px); } 65%, 100% { transform: translate(310px, 186px); } }
+    @keyframes gastar { 0%, 22% { transform: scaleX(1); } 30%, 57% { transform: scaleX(0.9); } 65%, 100% { transform: scaleX(0.8); } }
+    @keyframes n0 { 0%, 26% { opacity: 1; } 28%, 100% { opacity: 0; } }
+    @keyframes n1 { 0%, 26% { opacity: 0; } 28%, 61% { opacity: 1; } 63%, 100% { opacity: 0; } }
+    @keyframes n2 { 0%, 61% { opacity: 0; } 63%, 100% { opacity: 1; } }
+    @keyframes orden { 0%, 10% { opacity: 0; } 14%, 30% { opacity: 1; } 34%, 45% { opacity: 0; } 49%, 65% { opacity: 1; } 69%, 100% { opacity: 0; } }
+
+    @media (prefers-reduced-motion: reduce) { * { animation-duration: 0.01s !important; animation-delay: 0s !important; } }
+  </style>
+  <rect x="1" y="1" width="478" height="218" rx="18" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="2"/>
+  <line x1="24" y1="186" x2="456" y2="186" stroke="#ddd6fe" stroke-width="3" stroke-linecap="round"/>
+  <text x="40" y="52" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#065f46">batería</text>
+  <rect x="110" y="34" width="240" height="24" rx="7" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+  <rect class="carga" x="113" y="37" width="234" height="18" rx="5" fill="#10b981"/>
+  <rect x="352" y="40" width="6" height="12" rx="2" fill="#059669"/>
+  <text class="n0" x="406" y="52" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="18" font-weight="800" fill="#065f46">100</text><text class="n1" x="406" y="52" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="18" font-weight="800" fill="#065f46">90</text><text class="n2" x="406" y="52" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="18" font-weight="800" fill="#065f46">80</text>
+  <text class="orden" x="40" y="110" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="16" font-weight="800" fill="#7c3aed">bip.avanzar()</text>
+  <g class="bip" transform="translate(110 186)">
+    <g class="bip-cuerpo">
+      <line x1="0" y1="-70" x2="0" y2="-84" stroke="#1e293b" stroke-width="3"/>
+      <circle cx="0" cy="-87" r="5" fill="#f59e0b"/>
+      <rect x="-32" y="-72" width="64" height="50" rx="12" fill="#3b82f6"/>
+      <rect x="-23" y="-65" width="46" height="26" rx="7" fill="#0f172a"/>
+      <circle cx="-10" cy="-52" r="4.5" fill="#67e8f9"/>
+      <circle cx="10" cy="-52" r="4.5" fill="#67e8f9"/>
+      <g fill="#1e293b"><circle cx="-21" cy="-14" r="9"/><circle cx="0" cy="-14" r="9"/><circle cx="21" cy="-14" r="9"/></g>
+      <g fill="#94a3b8"><circle cx="-21" cy="-14" r="3"/><circle cx="0" cy="-14" r="3"/><circle cx="21" cy="-14" r="3"/></g>
+    </g>
+  </g>
+</svg>
