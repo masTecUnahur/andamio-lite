@@ -7,27 +7,27 @@
     @keyframes k0 { 0%, 2% { opacity: 0; } 12%, 100% { opacity: 1; } }@keyframes f1 { 0%, 30% { opacity: 0; } 38%, 100% { opacity: 1; } }@keyframes k1 { 0%, 38% { opacity: 0; } 48%, 100% { opacity: 1; } }@keyframes f2 { 0%, 58% { opacity: 0; } 66%, 100% { opacity: 1; } }@keyframes k2 { 0%, 66% { opacity: 0; } 76%, 100% { opacity: 1; } }
     @media (prefers-reduced-motion: reduce) { * { animation-duration: 0.01s !important; animation-delay: 0s !important; } }
   </style>
-  <rect x="1" y="1" width="478" height="218" rx="18" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="2"/>
-  <line x1="24" y1="196" x2="456" y2="196" stroke="#ddd6fe" stroke-width="3" stroke-linecap="round"/>
+  <rect x="1" y="1" width="478" height="218" rx="18" fill="#f3f8ee" stroke="#d5e8c4" stroke-width="2"/>
+  <line x1="24" y1="196" x2="456" y2="196" stroke="#d5e8c4" stroke-width="3" stroke-linecap="round"/>
   <g class="k0">
-    <rect x="160" y="14" width="160" height="84" rx="10" fill="#ffffff" stroke="#9333ea" stroke-width="3"/>
-    <rect x="160" y="14" width="160" height="26" rx="10" fill="#9333ea"/>
+    <rect x="160" y="14" width="160" height="84" rx="10" fill="#ffffff" stroke="#609e2f" stroke-width="3"/>
+    <rect x="160" y="14" width="160" height="26" rx="10" fill="#609e2f"/>
     <text x="240.0" y="32" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="900" fill="#ffffff">Personaje</text>
-    <text x="172" y="58" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#1e1b4b">energia</text><text x="172" y="76" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#1e1b4b">comer(cantidad)</text><text x="172" y="94" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#1e1b4b">moverse()</text>
+    <text x="172" y="58" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#1b2e0f">energia</text><text x="172" y="76" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#1b2e0f">comer(cantidad)</text><text x="172" y="94" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#1b2e0f">moverse()</text>
   </g>
-  <path class="f1" d="M 200 98 L 120 128" stroke="#9333ea" stroke-width="3" fill="none"/>
-  <path class="f2" d="M 280 98 L 360 128" stroke="#9333ea" stroke-width="3" fill="none"/>
+  <path class="f1" d="M 200 98 L 120 128" stroke="#609e2f" stroke-width="3" fill="none"/>
+  <path class="f2" d="M 280 98 L 360 128" stroke="#609e2f" stroke-width="3" fill="none"/>
   <g class="k1">
     <rect x="50" y="130" width="140" height="48" rx="10" fill="#ffffff" stroke="#3b82f6" stroke-width="3"/>
     <rect x="50" y="130" width="140" height="26" rx="10" fill="#3b82f6"/>
     <text x="120.0" y="148" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="900" fill="#ffffff">Robot</text>
-    <text x="62" y="174" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#1e1b4b">ruedas()</text>
+    <text x="62" y="174" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#1b2e0f">ruedas()</text>
   </g>
   <g class="k2">
     <rect x="290" y="130" width="140" height="48" rx="10" fill="#ffffff" stroke="#16a34a" stroke-width="3"/>
     <rect x="290" y="130" width="140" height="26" rx="10" fill="#16a34a"/>
     <text x="360.0" y="148" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="900" fill="#ffffff">Dragon</text>
-    <text x="302" y="174" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#1e1b4b">alas()</text>
+    <text x="302" y="174" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#1b2e0f">alas()</text>
   </g>
-  <text class="k2" x="240" y="210" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#6b21a8">inherits Personaje</text>
+  <text class="k2" x="240" y="210" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#3f6d1d">inherits Personaje</text>
 </svg>

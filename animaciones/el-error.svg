@@ -11,10 +11,10 @@
 
     @media (prefers-reduced-motion: reduce) { * { animation-duration: 0.01s !important; animation-delay: 0s !important; } }
   </style>
-  <rect x="1" y="1" width="478" height="218" rx="18" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="2"/>
-  <line x1="24" y1="196" x2="456" y2="196" stroke="#ddd6fe" stroke-width="3" stroke-linecap="round"/>
+  <rect x="1" y="1" width="478" height="218" rx="18" fill="#f3f8ee" stroke="#d5e8c4" stroke-width="2"/>
+  <line x1="24" y1="196" x2="456" y2="196" stroke="#d5e8c4" stroke-width="3" stroke-linecap="round"/>
   <g class="men">
-    <rect x="30" y="110" width="109" height="30" rx="15" fill="#7c3aed"/>
+    <rect x="30" y="110" width="109" height="30" rx="15" fill="#609e2f"/>
     <text x="84" y="130" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#ffffff">avanzar()</text>
   </g>
   <rect x="300" y="40" width="96" height="18" rx="5" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>

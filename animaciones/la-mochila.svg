@@ -14,8 +14,8 @@
     @keyframes n3 { 0%, 84% { opacity: 0; } 86%, 100% { opacity: 1; } }
     @media (prefers-reduced-motion: reduce) { * { animation-duration: 0.01s !important; animation-delay: 0s !important; } }
   </style>
-  <rect x="1" y="1" width="478" height="218" rx="18" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="2"/>
-  <line x1="24" y1="196" x2="456" y2="196" stroke="#ddd6fe" stroke-width="3" stroke-linecap="round"/>
+  <rect x="1" y="1" width="478" height="218" rx="18" fill="#f3f8ee" stroke="#d5e8c4" stroke-width="2"/>
+  <line x1="24" y1="196" x2="456" y2="196" stroke="#d5e8c4" stroke-width="3" stroke-linecap="round"/>
   <g>
     <path d="M 300 92 Q 300 64 340 64 Q 380 64 380 92" fill="none" stroke="#92400e" stroke-width="6"/>
     <rect x="280" y="90" width="120" height="100" rx="22" fill="#d97706"/>
